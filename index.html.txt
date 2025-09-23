@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bakhtiyar Ahmed | Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Montserrat', sans-serif; background: #f6f8fa; color: #181d27; margin: 0; }
+    header { background: #181d27; color: #fff; padding: 2rem 0; text-align: center; }
+    .headshot { width: 120px; border-radius: 60px; margin-bottom: 20px; }
+    nav { background: #fff; box-shadow: 0 2px 6px #eee; padding: 1rem 0; text-align: center; }
+    nav a { margin: 0 18px; color: #181d27; text-decoration: none; font-weight: bold; }
+    section { max-width: 900px; margin: 2rem auto; background: #fff; padding: 2rem; border-radius: 14px; box-shadow: 0 2px 24px #b4c8da30; }
+    h1, h2 { font-weight: 700; margin-top: 0; }
+    .skills ul { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 1rem; }
+    .skills li { background: #eaecef; padding: 0.8rem 1.2rem; border-radius: 8px; }
+    .project-list { display: grid; grid-template-columns: repeat(auto-fit,minmax(245px,1fr)); gap: 2rem; }
+    .project-card { background: #f6f8fa; padding: 1rem; border-radius: 12px; box-shadow: 0 1px 12px #b4c8da20; }
+    .project-card img { max-width: 100%; border-radius: 8px; }
+    .media-list { display: flex; flex-wrap: wrap; gap: 2rem; }
+    .media-list iframe, .media-list img { border-radius: 8px; max-width: 320px; }
+    .testimonial { font-style: italic; background: #eaecef; margin: 1rem 0; padding: 1rem; border-radius: 10px; }
+    footer { text-align: center; padding: 2rem 0; background: #181d27; color: #fff; }
+    .contact-links a { color: #3073ec; margin: 0 0.6rem; text-decoration: none; }
+    .resume-link { margin: 1rem 0 0.5rem 0; display: inline-block; }
+    form { background: #f6f8fa; padding: 1rem; border-radius: 10px; }
+    form input, form textarea { width: 95%; margin: 0.5rem 0; padding:0.7rem; border-radius: 8px; border: 1px solid #b4c8da; }
+    form button { background: #181d27; color: #fff; padding: 0.7rem 2rem; border-radius: 8px; border: none; font-weight: bold; cursor: pointer; }
+    @media (max-width:600px){section{padding:1rem;}nav{padding:0.6rem 0;}nav a{margin:0 7px;}.project-list, .media-list{flex-direction:column;grid-template-columns:1fr;}}
+  </style>
+</head>
+<body>
+  <header>
+    <img src="profile.jpg" alt="Bakhtiyar Ahmed Headshot" class="headshot">
+    <h1>Bakhtiyar Ahmed</h1>
+    <p>Mendix Developer | LMS Specialist | Content Creator</p>
+  </header>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#media">Content</a>
+    <a href="#blog">Blog</a>
+    <a href="#testimonials">Testimonials</a>
+    <a href="#resume">Resume</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  
+  <section id="about">
+    <h2>About Me</h2>
+    <p>I’m a Mendix developer with 4+ years of experience in low-code application development, LMS platforms, and workflow automation. I’ve worked with clients like MRPL and Dr. Reddy’s, leading development and training teams. Alongside my tech career, I run successful YouTube channels featuring anime shorts and motivational storytelling, blending creativity with software expertise.</p>
+  </section>
+  
+  <section id="skills" class="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li>Mendix</li>
+      <li>JavaScript</li>
+      <li>React</li>
+      <li>Node.js</li>
+      <li>Git & SVN</li>
+      <li>SEO (Fiverr Freelancer)</li>
+      <li>Content Creation (YouTube, Instagram)</li>
+      <li>Storywriting (Hindi & English)</li>
+    </ul>
+  </section>
+  
+  <section id="projects" class="project-list">
+    <h2>Featured Projects</h2>
+    <div class="project-card">
+      <img src="project-lms.png" alt="LMS Application Screenshot" />
+      <h3>EduTrack LMS</h3>
+      <p>Designed and developed an LMS with course management, surveys, proctoring, and workflow-based enrollment approvals.</p>
+      <p><a href="https://github.com/bakhtiyar/lms-project">View Code</a></p>
+    </div>
+    <div class="project-card">
+      <img src="anime-shorts.png" alt="Anime Shorts Project" />
+      <h3>Anime Shorts Channel</h3>
+      <p>Produced and edited popular shorts featuring GACHIAKUTA and other trending anime moments.</p>
+      <p><a href="https://youtube.com/yourchannel">Watch on YouTube</a></p>
+    </div>
+    <div class="project-card">
+      <img src="motivation-story.png" alt="Motivational Story Screenshot" />
+      <h3>Motivational Stories</h3>
+      <p>Scripted and published unique stories in Hindi and English, reaching thousands of viewers online.</p>
+    </div>
+  </section>
+  
+  <section id="media" class="media-list">
+    <h2>My Content</h2>
+    <iframe width="320" height="180" src="https://www.youtube.com/embed/VIDEO_ID1" title="Anime Short"></iframe>
+    <iframe width="320" height="180" src="https://www.youtube.com/embed/VIDEO_ID2" title="Motivational Story"></iframe>
+    <img src="instagram-reel.png" alt="Instagram Reel Sample" />
+  </section>
+  
+  <section id="blog">
+    <h2>Blog/Insights</h2>
+    <p><strong>Interview Prep for Technical Roles:</strong> Practical strategies to crack Mendix Advanced Developer and MTS interviews.</p>
+    <p><strong>Content Creation Techniques:</strong> My unique workflow for anime shorts and motivational storytelling that engages audiences.</p>
+  </section>
+  
+  <section id="testimonials">
+    <h2>Testimonials</h2>
+    <div class="testimonial">
+      "Bakhtiyar’s LMS solutions streamlined our training process. His Mendix expertise is top-notch!"
+    </div>
+    <div class="testimonial">
+      "His anime shorts channel growth was exponential due to focused branding and engaging storytelling."
+    </div>
+  </section>
+  
+  <section id="resume">
+    <h2>Resume Download</h2>
+    <a href="Bakhtiyar_Ahmed_Resume.pdf" class="resume-link">Download My CV (PDF)</a>
+  </section>
+  
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:bakhtiyar@example.com">bakhtiyar@example.com</a></p>
+    <p>
+      <a href="https://linkedin.com/in/bakhtiyarahmed">LinkedIn</a> | 
+      <a href="https://github.com/bakhtiyarahmed">GitHub</a> |
+      <a href="https://instagram.com/bakhtiyarahmed">Instagram</a>
+    </p>
+    <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+      <label for="name">Name:</label><br>
+      <input type="text" id="name" name="name" required><br>
+      <label for="email">Email:</label><br>
+      <input type="email" id="email" name="email" required><br>
+      <label for="message">Message:</label><br>
+      <textarea id="message" name="message" rows="4" required></textarea><br>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+  
+  <footer>
+    &copy; 2025 Bakhtiyar Ahmed. Portfolio crafted with Mendix, code, and creativity.
+  </footer>
+</body>
+</html>
